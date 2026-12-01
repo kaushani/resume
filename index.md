@@ -1,9 +1,7 @@
 ---
 layout: default
-title: Kaushani Roy Choudhury – Resume
+title: Kaushani Roy Choudhury
 ---
-
-# Kaushani Roy Choudhury
 
 **Senior Software Engineer** · Hyderabad, India
 📧 [kaushanirc97@gmail.com](mailto:kaushanirc97@gmail.com) · 📞 +91 8910663100 / 8978955937 · [LinkedIn](https://www.linkedin.com/in/kaushani-roy-choudhury-6a871010a/)
