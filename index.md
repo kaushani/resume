@@ -6,7 +6,7 @@ title: Kaushani Roy Choudhury
 **Senior Software Engineer** · Hyderabad, India
 📧 [kaushanirc97@gmail.com](mailto:kaushanirc97@gmail.com) · 📞 +91 8910663100 / 8978955937 · [LinkedIn](https://www.linkedin.com/in/kaushani-roy-choudhury-6a871010a/)
 
-**Skills:** Java 8/11/17, Spring Boot, Spring Security, Hibernate/JPA, MyBatis, microservices, RESTful APIs, Kafka, Aerospike, SQL, Angular, Tomcat, Maven, JUnit, Git, CI/CD, GCP, Splunk, Akamai
+**Skills:** Java 8/11/17, Spring Boot, Spring Security, Hibernate/JPA, MyBatis, microservices, RESTful APIs, Kafka, Aerospike, SQL, Angular, Tomcat, Maven, JUnit, Git, CI/CD, Agile/Scrum, GCP, Splunk, Akamai
 
 **AI Tools:** ChatGPT, Microsoft Copilot, Claude, Cursor
 

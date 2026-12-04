@@ -6,7 +6,7 @@ title: Kaushani Roy Choudhury – C# / .NET
 **Senior Software Engineer** · Hyderabad, India
 📧 [kaushanirc97@gmail.com](mailto:kaushanirc97@gmail.com) · 📞 +91 8910663100 / 8978955937 · [LinkedIn](https://www.linkedin.com/in/kaushani-roy-choudhury-6a871010a/)
 
-**Skills:** C#, .NET, Azure, Azure Cosmos DB, Redis, Akamai, CI/CD, GCP, Kafka, Aerospike, Java 8/11/17, Spring Boot, microservices, RESTful APIs, SQL, Angular, JUnit, Git, Splunk
+**Skills:** C#, .NET, Azure, Azure Cosmos DB, Redis, Akamai, CI/CD, GCP, Kafka, Aerospike, Java 8/11/17, Spring Boot, microservices, RESTful APIs, SQL, Angular, JUnit, Git, Agile/Scrum, Splunk
 
 **AI Tools:** ChatGPT, Microsoft Copilot, Claude, Cursor
 
